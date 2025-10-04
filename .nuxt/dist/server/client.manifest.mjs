@@ -1,0 +1,1 @@
+export { default } from "file:///C:/Users/gerar/OneDrive/Desktop/nuxt-vue-tutorial-variant%20(1)/node_modules/@nuxt/vite-builder/dist/runtime/client.manifest.mjs"
